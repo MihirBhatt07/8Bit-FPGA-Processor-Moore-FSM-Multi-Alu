@@ -1,0 +1,22 @@
+cd C:\COE328_Lab6\Lab6_ALU_Processor.qar
+cat << 'EOF' > .gitignore
+# Quartus II generated build folders
+db/
+incremental_db/
+output_files/
+simulation/
+work/
+
+# Temporary / compiled report & binary files
+*.rpt
+*.summary
+*.done
+*.jdi
+*.pin
+*.sld
+*.sof
+*.pof
+*.qws
+*.bak
+.DS_Store
+EOF
