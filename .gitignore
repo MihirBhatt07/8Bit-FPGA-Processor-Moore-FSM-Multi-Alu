@@ -1,0 +1,17 @@
+@"
+db/
+incremental_db/
+output_files/
+simulation/
+work/
+*.rpt
+*.summary
+*.done
+*.jdi
+*.pin
+*.sld
+*.sof
+*.pof
+*.qws
+*.bak
+.DS_Store
