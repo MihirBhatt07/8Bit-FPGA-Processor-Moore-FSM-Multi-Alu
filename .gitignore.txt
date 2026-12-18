@@ -1,0 +1,30 @@
+# Quartus generated build files
+db/
+incremental_db/
+output_files/
+
+# Generated simulation files
+simulation/modelsim/
+simulation/qsim/work/
+simulation/qsim/*.msim.vcd
+simulation/qsim/*.msim.vwf
+simulation/qsim/*.sim.vwf
+simulation/qsim/*.vt
+simulation/qsim/transcript
+simulation/qsim/vsim.wlf
+
+# Temporary and backup files
+*.qws
+*.qar
+*.qarlog
+*.vwf.temp
+*.bak
+
+# Compiled output files
+*.sof
+*.pof
+*.jic
+*.rbf
+*.vo
+*.vho
+*.sdo

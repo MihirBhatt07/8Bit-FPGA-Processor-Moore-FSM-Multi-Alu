@@ -1,0 +1,44 @@
+Quartus II Archive log --	C:/COE328_Lab6/Lab6_ALU_Processor.qarlog
+
+Archive:	C:/COE328_Lab6/Lab6_ALU_Processor.qar
+Date:		Thu Dec 17 19:31:57 2026
+Quartus II 64-Bit		13.0.1 Build 232 06/12/2013 SP 1 SJ Web Edition
+
+	=========== Files Selected: ===========
+C:/COE328_Lab6/4decod16.bdf
+C:/COE328_Lab6/4decod16waveform.vwf
+C:/COE328_Lab6/ALU.vhd
+C:/COE328_Lab6/ALU2.vhd
+C:/COE328_Lab6/ALU2waveform.vwf
+C:/COE328_Lab6/ALU3.vhd
+C:/COE328_Lab6/ALU3waveform.vwf
+C:/COE328_Lab6/ALUwaveform.vwf
+C:/COE328_Lab6/FSM_moore.vhd
+C:/COE328_Lab6/FSM_moorewaveform.vwf
+C:/COE328_Lab6/FullALUProcessorPart1.bdf
+C:/COE328_Lab6/FullALUProcessorPart1waveform.vwf
+C:/COE328_Lab6/FullALUProcessorPart2.bdf
+C:/COE328_Lab6/FullALUProcessorPart2waveform.bdf.vwf
+C:/COE328_Lab6/FullALUProcessorPart3.bdf
+C:/COE328_Lab6/FullALUProcessorPart3waveform.vwf
+C:/COE328_Lab6/Lab6_ALU_Processor.qpf
+C:/COE328_Lab6/Lab6_ALU_Processor.qsf
+C:/COE328_Lab6/db/Lab6_ALU_Processor.sim.vwf
+C:/COE328_Lab6/decod.vhd
+C:/COE328_Lab6/decodwaveform.vwf
+C:/COE328_Lab6/incremental_db/compiled_partitions/Lab6_ALU_Processor.db_info
+C:/COE328_Lab6/latch1.vhd
+C:/COE328_Lab6/latch1waveform.vwf
+C:/COE328_Lab6/sseg.vhd
+C:/COE328_Lab6/sseg2.vhd
+c:/altera/13.0sp1/quartus/bin64/assignment_defaults.qdf
+	======= Total: 27 files to archive =======
+
+	================ Status: ===============
+All files archived successfully.
+
+
+******* Archived project restoration attempt on Thu Dec 17 19:32:41 2026
+Source archive file:	C:/COE328_Lab6/Lab6_ALU_Processor.qar
+Archive was extracted into	C:/COE328_Lab6/Lab6_ALU_Processor_restored/
+		 - successfully.
